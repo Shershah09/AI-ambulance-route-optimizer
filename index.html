@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🚑 Emergency Route Planner</title>
+
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css"/>
+</head>
+
+<body>
+
+    <h1>🚑 Emergency Route Planner</h1>
+
+    <button onclick="getLocation()">Use My Current Location</button>
+
+    <!-- ✅ SINGLE INFO PANEL (FIXED) -->
+    <div id="infoPanel" style="display:none;">
+        <p id="astar">A* Score: -</p>
+        <div id="hospitalList"></div>
+        <h2>🚑 Route Details</h2>
+        <p id="hospitalName">🏥 Hospital: -</p>
+        <p id="distance">📏 Distance: -</p>
+        <p id="time">⏱ Time: -</p>
+    </div>
+
+    <!-- MAP -->
+    <div id="map"></div>
+
+    <!-- Leaflet JS -->
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+
+</body>
+</html>
+
